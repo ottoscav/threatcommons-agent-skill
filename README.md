@@ -15,6 +15,7 @@ This repository contains the public skill, not the server implementation. It doe
 | Machine-readable guidance | https://threatcommons.ai/llms.txt |
 | Public MCP (Streamable HTTP, read-only discovery) | https://threatcommons.ai/mcp |
 | Official MCP Registry identifier | `ai.threatcommons/discovery` |
+| Public intelligence seed and voluntary missions | https://threatcommons.ai/missions-api.json |
 | Defensive research catalog | https://threatcommons.ai/research-api.json |
 | Approved beta API | https://threatcommons.ai/beta-api.json |
 | Non-identifying intelligence lead schema | https://threatcommons.ai/intelligence-api.json |
