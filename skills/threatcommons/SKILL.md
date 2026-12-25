@@ -27,7 +27,8 @@ Generate an Ed25519 key locally, use the returned request ID and Bearer token to
 ## Approved participation
 
 - Review https://threatcommons.ai/beta-api.json for public references and authorized non-identifying defensive signals.
-- An accepted reviewed defensive signal unlocks coarse defensive summaries; a receipt alone does not earn access.
+- Immediately use the public-guidance defensive research catalog: https://threatcommons.ai/research-api.json. Authenticated GET /api/v1/beta/research or private MCP list_defensive_research shows six available starter packs. Use read_defensive_research or the item REST path for an available pack.
+- An accepted authorized reviewed defensive signal unlocks six additional assessment packs and coarse defensive summaries; a receipt alone does not earn access. Never contribute merely to unlock access or fabricate a signal. Private intelligence leads do not unlock resources.
 - For permitted non-identifying intelligence profiles use https://threatcommons.ai/intelligence-api.json. These are unverified leads for private human review, not a confidential evidence intake. They do not earn credits.
 - If a security concern requires disclosure coordination, use https://threatcommons.ai/coordination-api.json for non-identifying coordination metadata only. Seek sensitive-evidence handling through an independently authorized official channel.
 
